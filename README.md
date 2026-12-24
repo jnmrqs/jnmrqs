@@ -1,58 +1,69 @@
-<h1 align="left">Hi 👋! My name is Jean and I'm a developer.</h1>
+<div align="center">
 
-###
+# Jean Marques
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jnmrqs&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=nord&hide_border=false" height="150" alt="languages graph"  />
-  <img src="https://github-readme-stats.vercel.app/api?username=jnmrqs&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+### Software Developer · Embedded & Fullstack
+
+*From firmware to the interface.*
+
+[**LinkedIn**](https://www.linkedin.com/in/jean-marques-a66011328/) &nbsp;•&nbsp; [**About**](#-about) &nbsp;•&nbsp; [**Repositories**](#-repositories) &nbsp;•&nbsp; [**Toolbox**](#-toolbox)
+
 </div>
 
-###
+---
 
-<h2 align="left">Technologies</h2>
+## 👋 About
 
-###
+I like owning the whole path: the firmware on the device, the services behind it and the screen people actually use.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg" height="30" alt="embeddedc logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" height="30" alt="cmake logo"  />
+```yaml
+focus:     Embedded systems and fullstack development
+working:   [C++, Embedded C, Spring Boot, TypeScript, Linux, Bash, CMake]
+studying:  Computer Engineering @ PUCPR
+degree:    Systems Analysis and Development, PUCPR
+languages: [Portuguese, English (fluent, Cambridge)]
+```
+
+## 📦 Repositories
+
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| 🦾 [**robotic-arm**](https://github.com/jnmrqs/robotic-arm) | 4-servo robotic arm that solves a 2-disc Tower of Hanoi, calibrated over serial with settings stored in EEPROM | `C++` `Arduino` `PlatformIO` |
+| 🤖 [**robotic-maze-solver**](https://github.com/jnmrqs/robotic-maze-solver) | LEGO SPIKE Prime robot that solves mazes with the right-hand rule, using an ultrasonic sensor and gyroscope | `MicroPython` |
+| 📏 [**distance-detector**](https://github.com/jnmrqs/distance-detector) | Arduino Nano and HC-SR04 ultrasonic sensor giving visual feedback on how close objects are | `C++` `Arduino` `PlatformIO` |
+| 👥 [**Teste-Tecnico-Junior-Fullstack**](https://github.com/jnmrqs/Teste-Tecnico-Junior-Fullstack) | Fullstack technical challenge: client and address management with ViaCEP postal code autofill | `TypeScript` `React` `Express` `Prisma` `PostgreSQL` |
+| 📚 [**pucpr-atividade-somativa-2**](https://github.com/jnmrqs/pucpr-atividade-somativa-2) | BookManager, a library catalogue with login and book management (PUCPR coursework) | `PHP` `MySQL` `Docker` |
+| 🌐 [**pucpr-atividade-somativa-1**](https://github.com/jnmrqs/pucpr-atividade-somativa-1) | Multi-page website with a contact form and JavaScript validation (PUCPR coursework) | `HTML` `CSS` `JavaScript` |
+
+## 🧰 Toolbox
+
+<table>
+  <tr>
+    <th align="left">Area</th>
+    <th align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td>🔩 <b>Embedded</b></td>
+    <td><code>C</code> <code>C++</code> <code>ESP-IDF</code> <code>FreeRTOS</code> <code>Zephyr</code> <code>Arduino</code> <code>UART</code> <code>SPI</code> <code>I2C</code> <code>CMake</code></td>
+  </tr>
+  <tr>
+    <td>⚙️ <b>Back end</b></td>
+    <td><code>Java</code> <code>Spring Boot</code> <code>Python</code> <code>TCP/UDP</code> <code>HTTP</code></td>
+  </tr>
+  <tr>
+    <td>🎨 <b>Web & design</b></td>
+    <td><code>TypeScript</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>UI/UX</code> <code>Design Thinking</code></td>
+  </tr>
+  <tr>
+    <td>🐧 <b>Tooling</b></td>
+    <td><code>Linux</code> <code>Bash</code> <code>Docker</code> <code>Git</code> <code>CI/CD</code> <code>GDB</code> <code>Valgrind</code></td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+**Let's build something together** → [Connect on LinkedIn](https://www.linkedin.com/in/jean-marques-a66011328/)
+
 </div>
-
-###
-
-<h2 align="left">Socials</h2>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/jean-marques-a66011328/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
