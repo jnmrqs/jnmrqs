@@ -60,6 +60,13 @@ languages: [Portuguese, English (fluent, Cambridge)]
   </tr>
 </table>
 
+## 📊 GitHub stats
+
+<div align="center">
+  <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" height="170" alt="Most used languages" />
+</div>
+
 ---
 
 <div align="center">
